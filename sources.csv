@@ -1,0 +1,31 @@
+slug,company,domain,url,category,cta_label,cta_position,verified_date,notes
+gong,Gong,gong.io,https://www.gong.io,Revenue Intelligence,Book a demo,hero+nav,2026-05-07,Primary CTA across page; no competing free trial
+outreach,Outreach,outreach.ai,https://www.outreach.ai/,Sales Engagement,Get a demo,hero+nav,2026-05-07,Hero says 'Request a demo'; nav 'Get a demo'; both link to same demo page
+clari,Clari,clari.com,https://www.clari.com,Revenue Operations,See Clari in action,hero+nav,2026-05-07,Branded demo CTA; links to /demo-request/
+6sense,6sense,6sense.com,https://6sense.com,ABM/Sales Intelligence,Book Your Demo,hero+nav,2026-05-07,Repeated mid-page; primary throughout
+vercel,Vercel,vercel.com,https://vercel.com/contact/sales,Devtools/Infra,Get a custom demo,hero,2026-05-07,Enterprise sales page; full lead-qualification form
+launchdarkly,LaunchDarkly,launchdarkly.com,https://launchdarkly.com,Devtools/Feature Flags,Get a demo,nav,2026-05-07,Demo primary in nav; free trial in hero
+snyk,Snyk,snyk.io,https://snyk.io,Devtools/Security,Book a live demo,hero+nav,2026-05-07,Strong demo emphasis; 'live demo' framing differentiates
+postman,Postman Enterprise,postman.com,https://www.postman.com/enterprise/,Devtools/API,Schedule a demo,hero,2026-05-07,Enterprise landing page
+honeycomb,Honeycomb,honeycomb.io,https://www.honeycomb.io,Observability,Get a demo,hero+nav,2026-05-07,Paired with 'Start for free'
+splunk,Splunk,splunk.com,https://www.splunk.com,Observability/Security,Request a demo,hero,2026-05-07,Primary CTA in hero
+dynatrace,Dynatrace,dynatrace.com,https://www.dynatrace.com,Observability,Request demo,hero,2026-05-07,Paired with 'Try it free' at equal weight
+vanta,Vanta,vanta.com,https://www.vanta.com,Security/Compliance,Get a demo,hero+nav,2026-05-07,Multiple placements
+wiz,Wiz,wiz.io,https://www.wiz.io,Cloud Security,Get a demo,hero+nav,2026-05-07,Heavy emphasis throughout page
+tenable,Tenable,tenable.com,https://www.tenable.com,Security,Request a demo,hero+nav,2026-05-07,Repeated across product sections
+lattice,Lattice,lattice.com,https://www.lattice.com,HR/People Ops,Request a demo,hero+nav,2026-05-07,'Take a tour' is secondary
+bamboohr,BambooHR,bamboohr.com,https://www.bamboohr.com,HR Tech,Get My Free Demo,hero,2026-05-07,Personalized CTA copy; 'My' framing
+greenhouse,Greenhouse,greenhouse.com,https://www.greenhouse.com/,HR/Recruiting,Request a demo,hero+nav,2026-05-07,Multiple placements throughout
+customerio,Customer.io,customer.io,https://customer.io,MarTech/Messaging,Book a demo,hero+nav,2026-05-07,Paired with 'Get started' free signup
+iterable,Iterable,iterable.com,https://www.iterable.com,MarTech/CDP,Book a demo,hero+nav,2026-05-07,Hero CTA below H1
+klaviyo,Klaviyo,klaviyo.com,https://www.klaviyo.com,Marketing Automation,Get a demo,nav,2026-05-07,Standalone button alongside 'Sign up'
+churnzero,ChurnZero,churnzero.com,https://churnzero.com,Customer Success,BOOK A DEMO,hero+nav,2026-05-07,Replaced Gainsight (bot-blocked); CTA all caps in nav and hero
+intercom,Intercom,intercom.com,https://www.intercom.com,Customer Support,View demo,hero+nav,2026-05-07,Secondary to 'Start free trial' but still hero-prominent
+zendesk,Zendesk,zendesk.com,https://www.zendesk.com,Customer Support,View demo,hero+nav,2026-05-07,Paired with 'Try for free'
+chargebee,Chargebee,chargebee.com,https://www.chargebee.com,Subscription Billing,Get a Demo,hero+nav,2026-05-07,Paired with 'Start Free Trial'
+maxio,Maxio,maxio.com,https://www.maxio.com,Subscription Billing,Get a demo,hero+nav,2026-05-07,5+ placements
+procore,Procore,procore.com,https://www.procore.com,Vertical/Construction,See it in action,hero,2026-05-07,Hero CTA; 'Get a personalised demo' lower on page
+veeva,Veeva,veeva.com,https://www.veeva.com,Vertical/Life Sciences,See Product Demos,nav,2026-05-07,Demo center linked from nav
+servicetitan,ServiceTitan,servicetitan.com,https://www.servicetitan.com,Vertical/Home Services,Get Demo,hero+nav,2026-05-07,Persistent across pages
+hex,Hex,hex.tech,https://hex.tech,Data/Analytics,Request a demo,hero+nav,2026-05-07,Equal weight to 'Get started for free'
+sigma,Sigma Computing,sigmacomputing.com,https://www.sigmacomputing.com,Data/Analytics,Request a demo,hero+nav,2026-05-07,5+ placements with strategic intervals

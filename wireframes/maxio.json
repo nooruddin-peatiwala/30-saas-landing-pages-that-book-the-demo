@@ -1,0 +1,13 @@
+{
+  "blocks": [
+    {"label": "Announcement bar · 'The 2026 B2B Growth Report by Maxio is here. Download now'", "x": 0, "y": 0, "w": 1440, "h": 36},
+    {"label": "Nav · Maxio logo + Product/Pricing/Resources/Developers/Company", "x": 0, "y": 36, "w": 1440, "h": 56},
+    {"label": "Sign in link", "x": 1240, "y": 50, "w": 70, "h": 32},
+    {"label": "Sticky CTA · 'Get a demo'", "x": 1320, "y": 50, "w": 110, "h": 32, "highlight": true},
+    {"label": "Eyebrow · 'Billing and financial reporting software'", "x": 60, "y": 130, "w": 400, "h": 28},
+    {"label": "H1 · 'Big ideas need better billing'", "x": 60, "y": 170, "w": 600, "h": 200},
+    {"label": "Sub-headline · 'Power your AI business with the billing, rev rec, and reporting engine...'", "x": 60, "y": 380, "w": 600, "h": 60},
+    {"label": "Inline email + CTA · 'Business email' / 'Get a demo'", "x": 60, "y": 470, "w": 480, "h": 56, "highlight": true},
+    {"label": "Hero visual · revenue chart with growth call-out + AI assistant chat overlay", "x": 720, "y": 130, "w": 720, "h": 720}
+  ]
+}

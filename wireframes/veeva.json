@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Top utility bar · Contact Sales 866-417-3024 + Support Center + Regions + Industries", "x": 0, "y": 0, "w": 1440, "h": 40},
+    {"label": "Nav · Veeva logo + Products/Services/Customers/Resources/Events/About Veeva/Search", "x": 0, "y": 40, "w": 1440, "h": 60},
+    {"label": "Eyebrow · 'Our Vision'", "x": 600, "y": 240, "w": 240, "h": 28},
+    {"label": "H1 · 'Building the Industry Cloud for Life Sciences'", "x": 220, "y": 280, "w": 1000, "h": 160},
+    {"label": "Sub-headline · 'Software, AI, data, and consulting for R&D, quality, and commercial.'", "x": 320, "y": 460, "w": 800, "h": 36},
+    {"label": "Hero CTA · 'See the Impact →'", "x": 620, "y": 530, "w": 200, "h": 50, "highlight": true},
+    {"label": "Hero band · orange gradient background with abstract dot patterns", "x": 0, "y": 60, "w": 1440, "h": 720},
+    {"label": "Announcement strip · 'Veeva AI Agents Now Available' + 'Learn More →' (dark band)", "x": 0, "y": 800, "w": 1440, "h": 100}
+  ]
+}

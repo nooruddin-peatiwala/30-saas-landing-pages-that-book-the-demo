@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Announcement bar · 'Register now for O11yCon 2026...' + 'REGISTER NOW'", "x": 0, "y": 0, "w": 1440, "h": 50},
+    {"label": "Nav · honeycomb.io logo + Observability Platform/Solutions/Learn/Company/Pricing", "x": 0, "y": 50, "w": 1440, "h": 100},
+    {"label": "Sticky CTA · 'GET A DEMO'", "x": 1024, "y": 78, "w": 140, "h": 44, "highlight": true},
+    {"label": "Secondary nav CTA · 'START FOR FREE'", "x": 1180, "y": 78, "w": 144, "h": 44},
+    {"label": "H1 · 'Welcome to your new observability dashboard'", "x": 240, "y": 220, "w": 960, "h": 160},
+    {"label": "Sub-headline · 'Honeycomb gives you the rich context, sub-second query speeds...'", "x": 360, "y": 380, "w": 720, "h": 56},
+    {"label": "Paired hero CTAs · 'GET A DEMO' + 'START FOR FREE'", "x": 560, "y": 450, "w": 320, "h": 50, "highlight": true},
+    {"label": "Hero visual · Claude Code terminal connecting to honeycomb (MCP demo)", "x": 360, "y": 580, "w": 720, "h": 320}
+  ]
+}

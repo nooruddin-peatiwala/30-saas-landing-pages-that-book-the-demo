@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    {"label": "Nav · LaunchDarkly logo + product menu + Sign in", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Sticky CTA · 'Get a demo'", "x": 1300, "y": 16, "w": 120, "h": 36, "highlight": true},
+    {"label": "H1 · 'Move at AI speed. Stay in control.'", "x": 240, "y": 160, "w": 960, "h": 200},
+    {"label": "Sub-headline · 'The runtime control platform for releases, AI behavior...'", "x": 320, "y": 380, "w": 800, "h": 60},
+    {"label": "Email capture · 'Email address' + 'Get started' button", "x": 360, "y": 480, "w": 720, "h": 56},
+    {"label": "Chat widget · Toggle AI Chatbot popover", "x": 1080, "y": 460, "w": 320, "h": 160},
+    {"label": "Cookie banner · 'This website uses cookies' + Accept / Deny", "x": 0, "y": 760, "w": 1440, "h": 140}
+  ]
+}

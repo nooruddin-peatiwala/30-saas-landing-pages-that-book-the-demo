@@ -1,0 +1,420 @@
+/* 10demo Lead Magnet · print stylesheet
+ * Source of truth for brand tokens: ../../Website Mockup/Variants/brand-spec.md
+ * Designed for Letter (8.5 x 11 in) with 0.75in margins, except cover and CTA pages which go full-bleed.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --muted: #f5f5f5;
+  --muted-foreground: #525252;
+  --border: #e5e5e5;
+  --primary: #171717;
+
+  --lavender: #7b68ee;
+  --lavender-soft: #a195f3;
+  --lavender-tint: rgba(123, 104, 238, 0.10);
+  --orange: #ea6e1b;
+  --orange-soft: #f99c00;
+  --yellow: #ffe169;
+  --navy: #101828;
+
+  --radius: 10px;
+  --display-font: 'Unbounded', system-ui, -apple-system, sans-serif;
+  --body-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono-font: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+@page {
+  size: Letter;
+  margin: 0.6in 0.7in;
+}
+@page :first {
+  margin: 0;
+}
+@page bleed {
+  margin: 0;
+}
+
+html, body {
+  font-family: var(--body-font);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img, svg { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, .display {
+  font-family: var(--display-font);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--foreground);
+}
+
+/* ---------- Cover ---------- */
+
+.cover {
+  page: bleed;
+  page-break-after: always;
+  width: 100%;
+  height: 100vh;
+  min-height: 11in;
+  background: linear-gradient(180deg, #7b68ee 0%, rgba(123,104,238,0.55) 35%, rgba(123,104,238,0.18) 70%, #ffffff 100%);
+  padding: 0.9in 0.9in 0.9in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+  position: relative;
+}
+.cover .brandline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--display-font);
+  font-weight: 600;
+  font-size: 14pt;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+.cover .brandline svg { height: 22px; width: auto; }
+.cover .filter-white { filter: invert(1) brightness(2); }
+.cover .meta {
+  font-family: var(--mono-font);
+  font-size: 9pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 32px;
+}
+.cover h1 {
+  font-size: 56pt;
+  line-height: 1.0;
+  letter-spacing: -0.035em;
+  color: #fff;
+  max-width: 9in;
+}
+.cover h1 .accent { color: var(--orange); }
+.cover h1 .accent-yellow { color: var(--yellow); }
+.cover .sub {
+  font-size: 14pt;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.92);
+  max-width: 6.5in;
+  margin-top: 24px;
+  font-weight: 400;
+}
+.cover .footline {
+  font-family: var(--mono-font);
+  font-size: 8.5pt;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.72);
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+.cover .footline .url {
+  font-size: 11pt;
+  color: var(--orange);
+  font-family: var(--display-font);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+/* ---------- Intro / Conclusion ---------- */
+
+.section {
+  padding: 0.4in 0;
+  page-break-after: always;
+}
+.section h2 {
+  font-size: 26pt;
+  line-height: 1.05;
+  margin-bottom: 18px;
+  color: var(--navy);
+}
+.section h2 .accent { color: var(--lavender); }
+.section .lede {
+  font-size: 13pt;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+  margin-bottom: 22px;
+  max-width: 6.5in;
+}
+.section p {
+  font-size: 11pt;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  max-width: 6.5in;
+}
+.section p strong { color: var(--foreground); font-weight: 600; }
+.section ul {
+  margin: 12px 0 16px 18px;
+  font-size: 11pt;
+  line-height: 1.55;
+}
+.section ul li { margin-bottom: 8px; }
+
+/* ---------- TOC ---------- */
+
+.toc {
+  page-break-after: always;
+}
+.toc h2 {
+  font-size: 24pt;
+  margin-bottom: 18px;
+  color: var(--navy);
+}
+.toc-cols {
+  column-count: 2;
+  column-gap: 0.45in;
+  font-size: 10pt;
+  line-height: 1.5;
+}
+.toc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  break-inside: avoid;
+  border-bottom: 1px dotted var(--border);
+  padding: 5px 0;
+  gap: 8px;
+}
+.toc-row .num {
+  font-family: var(--mono-font);
+  color: var(--orange);
+  font-size: 9pt;
+  width: 1.6em;
+  flex-shrink: 0;
+}
+.toc-row .name { flex: 1; color: var(--foreground); font-weight: 500; }
+.toc-row .cat { color: var(--muted-foreground); font-size: 8.5pt; font-family: var(--mono-font); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ---------- Example page ---------- */
+
+.example {
+  page-break-before: always;
+  page-break-after: always;
+  padding: 0;
+}
+.example .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid var(--foreground);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+.example .num {
+  font-family: var(--mono-font);
+  font-size: 9pt;
+  color: var(--orange);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+.example .cat {
+  font-family: var(--mono-font);
+  font-size: 9pt;
+  color: var(--muted-foreground);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.example h2 {
+  font-size: 26pt;
+  line-height: 1.05;
+  margin: 0 0 4px;
+  color: var(--foreground);
+}
+.example .url {
+  font-family: var(--mono-font);
+  font-size: 9.5pt;
+  color: var(--lavender);
+  margin-bottom: 14px;
+  word-break: break-all;
+}
+.example .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.example .panel {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+.example .panel img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.example .panel-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(10,10,10,0.85);
+  color: #fff;
+  font-family: var(--mono-font);
+  font-size: 7.5pt;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.example .cta-pill {
+  display: inline-block;
+  font-family: var(--mono-font);
+  font-size: 9pt;
+  background: var(--orange);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+.example .analysis-label {
+  font-family: var(--mono-font);
+  font-size: 9pt;
+  color: var(--orange);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.example .analysis {
+  font-size: 10.5pt;
+  line-height: 1.55;
+  color: var(--foreground);
+}
+.example .source-line {
+  font-family: var(--mono-font);
+  font-size: 8pt;
+  color: var(--muted-foreground);
+  margin-top: 14px;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- CTA Inline Band (every 5 examples) — full-bleed orange ---------- */
+
+.cta-band {
+  page: bleed;
+  page-break-before: always;
+  page-break-after: always;
+  width: 100%;
+  height: 11in;
+  min-height: 11in;
+  background: var(--orange);
+  color: #fff;
+  padding: 1.0in 0.9in;
+  margin: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cta-band .label {
+  font-family: var(--mono-font);
+  font-size: 11pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 22px;
+}
+.cta-band h3 {
+  font-family: var(--display-font);
+  font-size: 44pt;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+  color: #fff;
+  max-width: 8in;
+}
+.cta-band .url {
+  font-family: var(--display-font);
+  font-size: 22pt;
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 2px solid rgba(255,255,255,0.55);
+  padding-bottom: 6px;
+  display: inline-block;
+}
+
+/* ---------- Full-bleed CTA (cover-style) ---------- */
+
+.cta-bleed {
+  page: bleed;
+  page-break-before: always;
+  page-break-after: always;
+  width: 100%;
+  height: 11in;
+  min-height: 11in;
+  background: linear-gradient(180deg, #7b68ee 0%, rgba(123,104,238,0.85) 50%, rgba(123,104,238,0.55) 100%);
+  padding: 1.0in 0.9in;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cta-bleed .label {
+  font-family: var(--mono-font);
+  font-size: 11pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--orange);
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  align-self: flex-start;
+  margin-bottom: 22px;
+}
+.cta-bleed h3 {
+  font-family: var(--display-font);
+  font-size: 44pt;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin-bottom: 22px;
+  color: #fff;
+  max-width: 9in;
+}
+.cta-bleed h3 .accent { color: var(--yellow); }
+.cta-bleed .sub {
+  font-size: 14pt;
+  line-height: 1.5;
+  color: #fff;
+  margin-bottom: 32px;
+  max-width: 6.5in;
+}
+.cta-bleed .url-button {
+  display: inline-block;
+  font-family: var(--display-font);
+  font-size: 18pt;
+  font-weight: 600;
+  background: var(--orange);
+  color: #fff;
+  padding: 18px 32px;
+  border-radius: 10px;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Print-only refinements ---------- */
+
+@media print {
+  body { font-size: 10.5pt; }
+  .cover, .cta-bleed, .cta-band { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .example, .section { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .panel img { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

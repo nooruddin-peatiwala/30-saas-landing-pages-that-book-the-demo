@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Postman logo + Product/Solutions/Pricing/Resources", "x": 0, "y": 0, "w": 1440, "h": 56},
+    {"label": "Contact Sales (secondary)", "x": 1080, "y": 14, "w": 110, "h": 32},
+    {"label": "Sticky CTA · 'Sign up for Free'", "x": 1208, "y": 14, "w": 116, "h": 32},
+    {"label": "H1 · 'Postman for Enterprise'", "x": 380, "y": 90, "w": 680, "h": 80},
+    {"label": "Sub-headline · 'Design, build, and ship quality APIs at scale...'", "x": 320, "y": 180, "w": 800, "h": 64},
+    {"label": "Hero CTA · 'Schedule a demo'", "x": 640, "y": 270, "w": 160, "h": 44, "highlight": true},
+    {"label": "Trust logo strip · Stripe, PayPal, Spotify, AWS, Intuit", "x": 80, "y": 380, "w": 1280, "h": 64},
+    {"label": "Hero visual / section transition · 'Powering the world's leading API teams'", "x": 80, "y": 350, "w": 1280, "h": 30}
+  ]
+}

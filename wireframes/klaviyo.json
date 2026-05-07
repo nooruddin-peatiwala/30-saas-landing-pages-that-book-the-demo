@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    {"label": "Nav · klaviyo logo + Platform/Apps & Integrations/Resources/Why Klaviyo/Pricing + locale + Login", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Sticky CTA · 'Sign up' (yellow)", "x": 1336, "y": 14, "w": 90, "h": 36},
+    {"label": "Eyebrow · 'The autonomous B2C CRM'", "x": 60, "y": 100, "w": 320, "h": 28},
+    {"label": "H1 · 'AI marketing & service to grow relationships'", "x": 60, "y": 140, "w": 600, "h": 200},
+    {"label": "Email capture · 'Email address' input + 'Sign up' submit", "x": 60, "y": 360, "w": 480, "h": 56, "highlight": true},
+    {"label": "Hero visual · video composite of woman + product UI (autoplay loop)", "x": 600, "y": 60, "w": 840, "h": 720},
+    {"label": "Cookie consent panel (overlay)", "x": 0, "y": 720, "w": 1440, "h": 180}
+  ]
+}

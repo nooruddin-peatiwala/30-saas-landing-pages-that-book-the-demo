@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    {"label": "Announcement bar · 'Join us at Exposure 2026 - Register now'", "x": 0, "y": 0, "w": 1440, "h": 32},
+    {"label": "Nav · Tenable logo + Platform/Products/Why Tenable/Resources/Partners/Company + 'Try'", "x": 0, "y": 32, "w": 1440, "h": 56},
+    {"label": "Sticky CTA · 'Buy'", "x": 1370, "y": 44, "w": 50, "h": 32, "highlight": true},
+    {"label": "H1 · 'Meet Tenable Hexa AI'", "x": 60, "y": 220, "w": 480, "h": 60},
+    {"label": "Sub-headline · 'The agentic engine of Tenable One Exposure Management built to simplify security operations and supercharge risk reduction.'", "x": 60, "y": 290, "w": 520, "h": 80},
+    {"label": "Hero CTA · 'Learn more'", "x": 60, "y": 400, "w": 120, "h": 44},
+    {"label": "Hero visual · animated 'COMPROMISED' hex grid + Hexa AI mark", "x": 0, "y": 80, "w": 1440, "h": 720}
+  ]
+}

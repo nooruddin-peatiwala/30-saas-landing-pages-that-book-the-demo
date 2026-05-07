@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Utility bar · search + locale + 'Sign in'", "x": 0, "y": 0, "w": 1440, "h": 48},
+    {"label": "Nav · Gong logo + product menu", "x": 0, "y": 48, "w": 1440, "h": 80},
+    {"label": "Sticky CTA · 'Book a demo'", "x": 1268, "y": 78, "w": 140, "h": 48, "highlight": true},
+    {"label": "Eyebrow · 'Gong Revenue AI OS'", "x": 580, "y": 220, "w": 280, "h": 28},
+    {"label": "H1 · 'THE #1 AI OPERATING SYSTEM FOR REVENUE TEAMS'", "x": 220, "y": 260, "w": 1000, "h": 160},
+    {"label": "Sub-headline · 'Built to help your revenue team crush goals...'", "x": 340, "y": 450, "w": 760, "h": 60},
+    {"label": "Secondary hero CTA · 'See it in action'", "x": 640, "y": 535, "w": 160, "h": 50},
+    {"label": "Hero visual · Gong dashboard product UI", "x": 140, "y": 660, "w": 1160, "h": 240}
+  ]
+}

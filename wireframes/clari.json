@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Clari logo + product menu + Pricing", "x": 0, "y": 0, "w": 1440, "h": 72},
+    {"label": "Sticky CTA · 'See Clari in action'", "x": 1260, "y": 18, "w": 160, "h": 40, "highlight": true},
+    {"label": "Eyebrow · 'The Predictive Revenue System'", "x": 80, "y": 160, "w": 360, "h": 24},
+    {"label": "H1 · 'SEE AND ACT ON EVERY REVENUE SIGNAL'", "x": 80, "y": 200, "w": 720, "h": 140},
+    {"label": "Sub-headline · 'End-to-end pipeline coverage, with AI agents...'", "x": 80, "y": 360, "w": 700, "h": 60},
+    {"label": "Hero CTAs · 'See a Platform Tour' + 'Discover Why Clari'", "x": 80, "y": 440, "w": 380, "h": 50},
+    {"label": "Hero visual · seller portrait + agent UI annotations", "x": 800, "y": 140, "w": 580, "h": 420},
+    {"label": "Stat strip · 50% / 2x / 96% / 20% with Forrester proof link", "x": 80, "y": 600, "w": 1280, "h": 100}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    {"label": "Nav · PROCORE logo + Solutions/Who We Serve/Why Procore/Resources/Support", "x": 0, "y": 0, "w": 1440, "h": 56},
+    {"label": "Log In link", "x": 1340, "y": 18, "w": 80, "h": 32},
+    {"label": "Eyebrow · 'CONSTRUCTION MANAGEMENT SOFTWARE'", "x": 60, "y": 100, "w": 600, "h": 28},
+    {"label": "H1 · 'Together, we can build it all'", "x": 60, "y": 140, "w": 700, "h": 200},
+    {"label": "Sub-headline · 'Manage your construction projects from preconstruction to closeout...'", "x": 800, "y": 130, "w": 580, "h": 80},
+    {"label": "Hero CTAs · 'Learn more' (orange) + 'See it in action →'", "x": 800, "y": 220, "w": 320, "h": 50, "highlight": true},
+    {"label": "Hero visual · aerial photo of construction site (data centers/industrial)", "x": 0, "y": 360, "w": 1440, "h": 540}
+  ]
+}

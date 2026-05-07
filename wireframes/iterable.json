@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Iterable logo + Product/Solutions/Why Iterable/Resources", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Login link", "x": 1240, "y": 18, "w": 60, "h": 32},
+    {"label": "Sticky CTA · 'Sign up' (yellow)", "x": 1316, "y": 14, "w": 110, "h": 36},
+    {"label": "H1 · 'Most platforms react. Iterable adapts intelligently and in real time.'", "x": 60, "y": 110, "w": 700, "h": 240},
+    {"label": "Sub-headline · 'Iterable is the AI customer engagement platform global brands trust...'", "x": 60, "y": 360, "w": 600, "h": 60},
+    {"label": "Hero CTAs · 'Book a demo' + 'Take a Tour'", "x": 60, "y": 460, "w": 280, "h": 50, "highlight": true},
+    {"label": "Hero visual · candidate using iPhone with floating chat UI cards (real-life-meets-product)", "x": 720, "y": 80, "w": 700, "h": 600},
+    {"label": "Trust logo strip · Fabletics, Hello Fresh, Washington Post, Square, PGA, Redfin", "x": 60, "y": 760, "w": 1320, "h": 60}
+  ]
+}

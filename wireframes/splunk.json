@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Announcement bar · 'Splunk is now a Cisco company'", "x": 0, "y": 0, "w": 1440, "h": 36},
+    {"label": "Nav · Splunk logo + Products/Security/Observability/Industries/Resources/Pricing", "x": 0, "y": 36, "w": 1440, "h": 64},
+    {"label": "Nav links · Support / Log in", "x": 1180, "y": 50, "w": 130, "h": 30},
+    {"label": "Sticky CTA · 'Trials & Downloads'", "x": 1316, "y": 50, "w": 110, "h": 32},
+    {"label": "H1 · 'Security and observability at enterprise scale'", "x": 80, "y": 200, "w": 600, "h": 180},
+    {"label": "Sub-headline · 'Revolutionize digital resilience for the AI era.'", "x": 80, "y": 400, "w": 600, "h": 36},
+    {"label": "Hero CTA · 'Request a demo'", "x": 80, "y": 460, "w": 160, "h": 50, "highlight": true},
+    {"label": "Hero visual · live security/ops dashboard with KPIs (success rate, service map, throughput)", "x": 720, "y": 200, "w": 640, "h": 480}
+  ]
+}

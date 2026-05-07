@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Vercel logo + product menu + Ask AI + Log In", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Sticky CTA · 'Sign Up'", "x": 1338, "y": 18, "w": 80, "h": 32},
+    {"label": "H1 · 'Talk to our Sales team.'", "x": 230, "y": 290, "w": 540, "h": 60},
+    {"label": "Value point · 'Get a custom demo' description", "x": 230, "y": 360, "w": 480, "h": 60, "highlight": true},
+    {"label": "Value point · 'Set up your Enterprise trial' description", "x": 230, "y": 470, "w": 480, "h": 60},
+    {"label": "Customer proof tiles · '6x faster' eBay + '98% faster' Tripadvisor", "x": 230, "y": 600, "w": 480, "h": 140},
+    {"label": "Lead form · email + name + phone + country + size + interest", "x": 770, "y": 280, "w": 440, "h": 600},
+    {"label": "Customer quote · Sonos testimonial", "x": 230, "y": 800, "w": 480, "h": 80}
+  ]
+}

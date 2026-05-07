@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Snyk logo + Platform/Resources/Company/Pricing", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Sticky CTA · 'Book a live demo'", "x": 1280, "y": 14, "w": 140, "h": 36, "highlight": true},
+    {"label": "Sign up button (secondary)", "x": 1186, "y": 14, "w": 80, "h": 36},
+    {"label": "Eyebrow announcement · 'Using AI in your code? Snyk AI-BOM helps...'", "x": 200, "y": 110, "w": 1040, "h": 38},
+    {"label": "H1 · 'Introducing the AI Security Fabric'", "x": 280, "y": 200, "w": 880, "h": 100},
+    {"label": "Sub-headline · 'Unleash AI Innovators Securely'", "x": 380, "y": 320, "w": 680, "h": 60},
+    {"label": "Hero CTA · 'Explore the platform'", "x": 640, "y": 480, "w": 160, "h": 50},
+    {"label": "Hero visual · neon Snyk wordmark on dark gradient", "x": 280, "y": 580, "w": 880, "h": 320}
+  ]
+}

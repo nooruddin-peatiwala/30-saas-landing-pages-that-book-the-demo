@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · ChurnZero logo + Software/AI & AI Agents/Solutions/About/Resources/Blog", "x": 0, "y": 0, "w": 1440, "h": 110},
+    {"label": "Login button (outline)", "x": 1106, "y": 30, "w": 90, "h": 50},
+    {"label": "Sticky CTA · 'BOOK A DEMO' (red)", "x": 1212, "y": 30, "w": 200, "h": 50, "highlight": true},
+    {"label": "H1 · 'Fight Churn with AI-Powered Customer Success Software'", "x": 380, "y": 180, "w": 680, "h": 130},
+    {"label": "Sub-headline · 'ChurnZero is the engine for customer growth—powered by AI Agents...'", "x": 320, "y": 320, "w": 800, "h": 80},
+    {"label": "Hero CTA · email field + 'REQUEST YOUR DEMO' (red)", "x": 420, "y": 460, "w": 600, "h": 56, "highlight": true},
+    {"label": "Stat block trio · 65% reduction · 13x increase · 21% increase", "x": 320, "y": 580, "w": 800, "h": 200},
+    {"label": "Section eyebrow · 'What can you achieve with ChurnZero?'", "x": 480, "y": 540, "w": 480, "h": 40}
+  ]
+}

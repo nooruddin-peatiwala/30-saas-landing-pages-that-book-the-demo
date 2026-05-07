@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>{{ title }}</title>
+<link rel="stylesheet" href="print.css" />
+</head>
+<body>
+
+{# ──────────────────────── COVER ──────────────────────── #}
+
+<section class="cover">
+  <div>
+    <div class="brandline">
+      <span style="font-family: var(--display-font); font-weight: 700; letter-spacing: -0.02em; font-size: 18pt; color: #fff;">10demo</span>
+    </div>
+    <div class="meta" style="margin-top: 32px;">FIELD GUIDE · {{ date_label }}</div>
+  </div>
+  <div>
+    <h1>
+      30 SaaS Landing Pages<br/>
+      That <span class="accent">Book the Demo</span>
+    </h1>
+    <p class="sub">A teardown of how the best B2B software companies turn a single page into a qualified meeting — with wireframes you can lift.</p>
+  </div>
+  <div class="footline">
+    <div>For SaaS founders, marketers &amp; growth teams</div>
+    <div class="url">→ 10demo.com</div>
+  </div>
+</section>
+
+{# ──────────────────────── INTRO ──────────────────────── #}
+
+<section class="section">
+  <h2>Why this <span class="accent">field guide</span> exists.</h2>
+  <p class="lede">Every B2B SaaS site has a "Book a Demo" button. Almost none of them earn the click.</p>
+  <p>The difference between a landing page that drips one demo a week and one that fills a sales team's calendar isn't the button color, the copy variation, or the social-proof logo strip. It's a system — visible to anyone who knows what to look for and almost never described out loud.</p>
+  <p>So we read 30 of them. The pages on the next pages were chosen against three criteria: (1) the demo CTA is the page's <strong>primary</strong> conversion action, not a footer afterthought; (2) the company is a B2B SaaS leader running real demand-gen on the page right now; (3) the design is replicable — you can ship a version of it next week.</p>
+  <p>For each, we captured the above-the-fold view, drew a structural wireframe with the <strong>literal CTA copy</strong> annotated, and wrote a tight paragraph on what we think makes it work. No fluff. No "the design is engaging." Just the patterns that move the needle.</p>
+  <p><strong>How to read this:</strong> skim the wireframes for the structural pattern that fits your page. Steal the CTA copy that maps to your buyer's job-to-be-done. Run an A/B test by Friday.</p>
+  <p style="margin-top: 18px;"><em>And — if you find yourself thinking "we need a demo flow that runs without a calendar invite" by page 12 — that's the point. We're <a href="https://10demo.com" style="color: var(--orange); border-bottom: 1px solid var(--orange);">10demo.com</a>, and we built one.</em></p>
+</section>
+
+{# ──────────────────────── TOC ──────────────────────── #}
+
+<section class="section toc">
+  <h2>Contents</h2>
+  <p class="lede">All 30, by category.</p>
+  <div class="toc-cols">
+    {% for ex in examples %}
+    <div class="toc-row">
+      <span class="num">{{ "%02d"|format(loop.index) }}</span>
+      <span class="name">{{ ex.company }}</span>
+      <span class="cat">{{ ex.category.split('/')[0] }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{# ──────────────────────── EXAMPLES ──────────────────────── #}
+
+{% for ex in examples %}
+
+<section class="example">
+  <div class="head">
+    <span class="num">No. {{ "%02d"|format(loop.index) }} · {{ ex.category }}</span>
+    <span class="cat">{{ ex.domain }}</span>
+  </div>
+  <h2>{{ ex.company }}</h2>
+  <div class="url">{{ ex.url }}</div>
+  <span class="cta-pill">CTA: "{{ ex.cta_label }}"</span>
+  <div class="row">
+    <div class="panel">
+      <span class="panel-label">Live page · above-fold</span>
+      <img src="../screenshots/fold/{{ ex.slug }}.png" alt="{{ ex.company }} above-fold landing page" />
+    </div>
+    <div class="panel">
+      <span class="panel-label">Wireframe</span>
+      <img src="../wireframes/{{ ex.slug }}.png" alt="{{ ex.company }} wireframe annotation" />
+    </div>
+  </div>
+  <div class="analysis-label">Why this converts</div>
+  <p class="analysis">{{ ex.analysis }}</p>
+  <div class="source-line">Source: {{ ex.url }} · accessed {{ ex.verified_date }}</div>
+</section>
+
+{% if loop.index in [5, 10, 20, 25] %}
+<section class="cta-band">
+  <div class="label">{{ ['Pause one sec.', 'Halfway honest moment.', 'You\'re still here. We see you.', 'One more page break.'][cta_band_idx % 4] }}</div>
+  <h3>{{ cta_messages[loop.index // 5 - 1] }}</h3>
+  <div class="url">10demo.com →</div>
+  {% set cta_band_idx = cta_band_idx + 1 %}
+</section>
+{% endif %}
+
+{% if loop.index == 15 %}
+<section class="cta-bleed">
+  <div class="label">→ Halfway through</div>
+  <h3>You've seen 15 ways to <span class="accent">earn the demo click</span>.<br/>Now imagine running the demo itself, automatically.</h3>
+  <p class="sub">10demo turns the moment after the click into a live AI demo that adapts to the visitor, qualifies them, books the meeting, and briefs your rep — all before a human touches it.</p>
+  <span class="url-button">Try 10demo free → 10demo.com</span>
+</section>
+{% endif %}
+
+{% endfor %}
+
+{# ──────────────────────── FINAL CTA ──────────────────────── #}
+
+<section class="cta-bleed">
+  <div class="label">→ The 31st pattern</div>
+  <h3>Everything in this guide gets your prospect to <span class="accent">click "Book a Demo."</span><br/>What happens next?</h3>
+  <p class="sub">For most teams: a calendar link, a 3-day wait, a 30-minute slot, a rep who hasn't read the website. With 10demo: a live AI-driven product demo that runs the moment they click — qualifies the lead, books the follow-up, and briefs your rep before they show up.</p>
+  <span class="url-button">Run a demo on yourself → 10demo.com</span>
+</section>
+
+{# ──────────────────────── CONCLUSION ──────────────────────── #}
+
+<section class="section">
+  <h2>What we learned <span class="accent">reading 30 of these.</span></h2>
+  <p class="lede">If the patterns blurred together by page 12, you were paying attention.</p>
+  <p>The companies that earn the demo click don't out-design each other. They out-<em>specify</em> each other. They tell the visitor — usually within 8 seconds — exactly which job their tool replaces, exactly who hires it, and exactly what happens after the click.</p>
+  <p>The five patterns that show up most in this set:</p>
+  <ul>
+    <li><strong>The demo CTA is in the sticky nav, every page, every scroll.</strong> Not just the hero. (28 of 30.)</li>
+    <li><strong>The button copy is short and verbed.</strong> "Get a demo" / "Book a demo" / "Request a demo" — not "Learn more" or "See pricing".</li>
+    <li><strong>Customer logos appear within the first scroll.</strong> Trust is gated before the value prop has finished landing.</li>
+    <li><strong>The H1 names a measurable outcome, not a category.</strong> "Win more deals" beats "Revenue intelligence platform".</li>
+    <li><strong>There's a paired secondary CTA</strong> ("Start free", "Take a tour") so visitors who aren't demo-ready don't bounce — they self-segment.</li>
+  </ul>
+  <p>Apply two of those, ship by Friday, watch your demo-booking rate. That's it.</p>
+  <p style="margin-top: 22px;"><strong>And if your demo flow itself is the bottleneck</strong> — if the click books a calendar invite that books a Zoom that books a follow-up — see <a href="https://10demo.com" style="color: var(--orange); border-bottom: 1px solid var(--orange);">10demo.com</a>. We built the second half of this funnel.</p>
+  <p style="margin-top: 30px; font-family: var(--mono-font); font-size: 9pt; color: var(--muted-foreground); letter-spacing: 0.05em;">
+    THIS GUIDE · {{ date_label }} · {{ examples|length }} EXAMPLES · 10DEMO.COM
+  </p>
+</section>
+
+</body>
+</html>

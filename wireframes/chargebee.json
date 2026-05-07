@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · chargebee logo + Products/Solutions/Pricing/Partners/Developers/Resources", "x": 0, "y": 0, "w": 1440, "h": 64},
+    {"label": "Login link", "x": 1352, "y": 18, "w": 80, "h": 32},
+    {"label": "Sticky CTA · 'Get a Demo' (with submenu Billing/Receivables/Retention/Growth)", "x": 1240, "y": 14, "w": 110, "h": 36, "highlight": true},
+    {"label": "Free trial CTA · 'Start Free Trial' (orange outline)", "x": 1116, "y": 14, "w": 120, "h": 36},
+    {"label": "H1 · 'Every Pricing Model, One Billing System'", "x": 240, "y": 100, "w": 740, "h": 130},
+    {"label": "Sub-headline · 'Adopt new pricing models—tiered, usage-based, flat-fee, or any custom model...'", "x": 280, "y": 240, "w": 660, "h": 60},
+    {"label": "Hero CTAs · 'Get a Demo →' (orange filled) + 'Start Free Trial →' (text)", "x": 480, "y": 320, "w": 320, "h": 50, "highlight": true},
+    {"label": "Hero visual · pricing-table product UI screenshot ($0.03 / $0.20 / $1.30 tiers)", "x": 220, "y": 440, "w": 1000, "h": 460}
+  ]
+}

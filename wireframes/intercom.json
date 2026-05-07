@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Announcement bar · 'Introducing Intercom 2 - Discover over 85 product updates. Learn more'", "x": 0, "y": 0, "w": 1440, "h": 36},
+    {"label": "Nav · Intercom logo + Product/Customers/Developers/Pricing", "x": 0, "y": 36, "w": 1440, "h": 56},
+    {"label": "Nav links · Log in / Contact sales / View demo", "x": 1040, "y": 50, "w": 240, "h": 32},
+    {"label": "Sticky CTAs · 'Start free trial' + 'Fin AI Agent'", "x": 1248, "y": 46, "w": 184, "h": 40},
+    {"label": "H1 · 'The only helpdesk designed for the AI Agent era'", "x": 60, "y": 130, "w": 700, "h": 200},
+    {"label": "Sub-headline · 'Intercom is the only helpdesk natively integrated with Agent, Fin...'", "x": 800, "y": 130, "w": 460, "h": 120},
+    {"label": "Hero CTAs · 'Start free demo' + 'View demo'", "x": 800, "y": 270, "w": 280, "h": 50, "highlight": true},
+    {"label": "Customer logo strip (photographic) · 6 customer thumbnails", "x": 60, "y": 380, "w": 1320, "h": 130}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"label": "Nav · Vanta logo + Platform/Solutions/Partners/Resources/Plans + 'Log in'", "x": 0, "y": 0, "w": 1440, "h": 72},
+    {"label": "Sticky CTA · 'Get a demo'", "x": 1210, "y": 18, "w": 160, "h": 40, "highlight": true},
+    {"label": "Announcement bar · 'Vanta Government Cloud is now FedRAMP 20x Moderate authorized'", "x": 0, "y": 72, "w": 1440, "h": 56},
+    {"label": "H1 · 'Trust is everything'", "x": 220, "y": 240, "w": 1000, "h": 110},
+    {"label": "Sub-headline · 'Earn and prove it with Vanta.'", "x": 480, "y": 350, "w": 480, "h": 36},
+    {"label": "Hero email capture + CTA · 'Get a demo'", "x": 510, "y": 410, "w": 420, "h": 56},
+    {"label": "Hero visual · Vanta product dashboard with ISO 42001 framework", "x": 80, "y": 530, "w": 1280, "h": 320},
+    {"label": "Trust logo strip · ramp, Cursor, snowflake, clay, Lovable", "x": 80, "y": 850, "w": 1280, "h": 50}
+  ]
+}
